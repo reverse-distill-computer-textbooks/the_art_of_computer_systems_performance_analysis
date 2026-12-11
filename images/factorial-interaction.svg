@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 264" role="img" aria-labelledby="t d">
+<title id="t">Two-factor cache and prefetch interaction</title>
+<desc id="d">With a small cache, enabling prefetch makes latency rise from 103 to 109 milliseconds. With a large cache it falls from 99 to 93 milliseconds.</desc>
+<rect width="560" height="264" rx="14" fill="#edf6f8"/>
+<g font-family="sans-serif" fill="#132f3c"><text x="24" y="29" font-size="18">Prefetch changes latency in opposite directions</text><text x="28" y="56" font-size="13">ms</text></g>
+<path d="M48 66v143h383" fill="none" stroke="#58747d" stroke-width="2"/>
+<path d="M130 113L361 77" stroke="#a24221" stroke-width="3"/>
+<path d="M130 137L361 173" stroke="#096372" stroke-width="3"/>
+<g fill="#a24221"><circle cx="130" cy="113" r="5"/><circle cx="361" cy="77" r="5"/></g>
+<g fill="#096372"><circle cx="130" cy="137" r="5"/><circle cx="361" cy="173" r="5"/></g>
+<g font-family="sans-serif" font-size="15" fill="#132f3c"><text x="92" y="109">103</text><text x="94" y="155">99</text><text x="375" y="81">109 · small cache</text><text x="375" y="178">93 · large cache</text><text x="82" y="239">Prefetch off</text><text x="309" y="239">Prefetch on</text></g>
+</svg>

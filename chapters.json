@@ -1,0 +1,187 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01-performance-as-decision.md",
+    "title": "1. Evaluate performance to make a decision",
+    "part": "I. The evaluation process"
+  },
+  {
+    "file": "chapters/02-avoiding-comparison-errors.md",
+    "title": "2. Avoid experiments that answer the wrong question",
+    "part": "I. The evaluation process"
+  },
+  {
+    "file": "chapters/03-techniques-and-metrics.md",
+    "title": "3. Match techniques and measures to the decision",
+    "part": "I. The evaluation process"
+  },
+  {
+    "file": "chapters/04-benchmark-workloads.md",
+    "title": "4. Know what each benchmark actually exercises",
+    "part": "II. Workloads and measurement"
+  },
+  {
+    "file": "chapters/05-workload-selection.md",
+    "title": "5. Select workloads that represent the decision",
+    "part": "II. Workloads and measurement"
+  },
+  {
+    "file": "chapters/06-workload-characterization.md",
+    "title": "6. Summarize a trace without losing its mechanism",
+    "part": "II. Workloads and measurement"
+  },
+  {
+    "file": "chapters/07-monitors.md",
+    "title": "7. Observe the system without changing the answer",
+    "part": "II. Workloads and measurement"
+  },
+  {
+    "file": "chapters/08-execution-and-accounting.md",
+    "title": "8. Locate program costs and account for resource use",
+    "part": "II. Workloads and measurement"
+  },
+  {
+    "file": "chapters/09-capacity-and-benchmarks.md",
+    "title": "9. Planning capacity and designing fair benchmarks",
+    "part": "II. Workloads and measurement"
+  },
+  {
+    "file": "chapters/10-presenting-performance-data.md",
+    "title": "10. Making performance charts answer a question",
+    "part": "II. Workloads and measurement"
+  },
+  {
+    "file": "chapters/11-ratio-comparisons.md",
+    "title": "11. Comparing performance without denominator tricks",
+    "part": "II. Workloads and measurement"
+  },
+  {
+    "file": "chapters/12-summarizing-measurement.md",
+    "title": "12. Summarizing measurements without erasing their structure",
+    "part": "III. Statistics and regression"
+  },
+  {
+    "file": "chapters/13-comparing-systems-with-samples.md",
+    "title": "13. Estimating differences from benchmark samples",
+    "part": "III. Statistics and regression"
+  },
+  {
+    "file": "chapters/14-fitting-a-line.md",
+    "title": "14. Fitting and checking a simple regression",
+    "part": "III. Statistics and regression"
+  },
+  {
+    "file": "chapters/15-regression-beyond-one-line.md",
+    "title": "15. Regression with more predictors and more realistic shapes",
+    "part": "III. Statistics and regression"
+  },
+  {
+    "file": "chapters/16-designing-experiments.md",
+    "title": "16. Designing experiments that answer a decision",
+    "part": "IV. Designing experiments"
+  },
+  {
+    "file": "chapters/17-two-level-full-factorials.md",
+    "title": "17. Full factorials with two levels per knob",
+    "part": "IV. Designing experiments"
+  },
+  {
+    "file": "chapters/18-replicating-factorial-runs.md",
+    "title": "18. Replicated factorials and experimental error",
+    "part": "IV. Designing experiments"
+  },
+  {
+    "file": "chapters/19-fractional-factorials.md",
+    "title": "19. Screening with fractions of the full factorial",
+    "part": "IV. Designing experiments"
+  },
+  {
+    "file": "chapters/20-one-factor-inference.md",
+    "title": "20. Comparing several settings of one factor",
+    "part": "IV. Designing experiments"
+  },
+  {
+    "file": "chapters/21-two-factor-single-observation.md",
+    "title": "21. Crossing two factors without cell replicates",
+    "part": "IV. Designing experiments"
+  },
+  {
+    "file": "chapters/22-two-factor-replicated.md",
+    "title": "22. Isolating interactions with replicated cells",
+    "part": "IV. Designing experiments"
+  },
+  {
+    "file": "chapters/23-general-factorial-designs.md",
+    "title": "23. Full factorials with more factors and levels",
+    "part": "IV. Designing experiments"
+  },
+  {
+    "file": "chapters/24-simulation-models.md",
+    "title": "24. Designing a simulation that answers a decision",
+    "part": "V. Simulation"
+  },
+  {
+    "file": "chapters/25-simulation-evidence.md",
+    "title": "25. Turning simulation output into evidence",
+    "part": "V. Simulation"
+  },
+  {
+    "file": "chapters/26-simulation-random-streams.md",
+    "title": "26. Generating reproducible pseudorandom inputs",
+    "part": "V. Simulation"
+  },
+  {
+    "file": "chapters/27-random-stream-tests.md",
+    "title": "27. Testing a simulation’s random stream",
+    "part": "V. Simulation"
+  },
+  {
+    "file": "chapters/28-generating-distributed-values.md",
+    "title": "28. Converting a uniform stream into useful variates",
+    "part": "V. Simulation"
+  },
+  {
+    "file": "chapters/29-distribution-toolkit.md",
+    "title": "29. Matching probability distributions to mechanisms",
+    "part": "V. Simulation"
+  },
+  {
+    "file": "chapters/30-queue-basics.md",
+    "title": "30. Reading a queue model",
+    "part": "VI. Queueing models"
+  },
+  {
+    "file": "chapters/31-single-queue-models.md",
+    "title": "31. Solving one service station",
+    "part": "VI. Queueing models"
+  },
+  {
+    "file": "chapters/32-network-models.md",
+    "title": "32. Connecting queues into a model",
+    "part": "VI. Queueing models"
+  },
+  {
+    "file": "chapters/33-operational-identities.md",
+    "title": "33. Check a model against counters",
+    "part": "VI. Queueing models"
+  },
+  {
+    "file": "chapters/34-mean-value-methods.md",
+    "title": "34. Solve means without enumerating every state",
+    "part": "VI. Queueing models"
+  },
+  {
+    "file": "chapters/35-convolution-normalization.md",
+    "title": "35. Normalize a closed product-form network",
+    "part": "VI. Queueing models"
+  },
+  {
+    "file": "chapters/36-hierarchical-models.md",
+    "title": "36. Reduce a large network without hiding its bottleneck",
+    "part": "VI. Queueing models"
+  }
+]
